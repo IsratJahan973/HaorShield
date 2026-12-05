@@ -1,5 +1,5 @@
 {
-  "issued_at": "2026-12-05T02:52:03.118035+06:00",
+  "issued_at": "2026-12-05T13:47:46.086107+06:00",
   "target_window_start_local": "2026-12-06",
   "target_window_end_local": {
     "24": "2026-12-07",
@@ -25,9 +25,9 @@
       "longitude": 91.395,
       "forecast_rain_24h_mm": 0.0,
       "experimental_24h_score_pct": 1.99,
-      "forecast_rain_48h_mm": 0.2,
+      "forecast_rain_48h_mm": 0.0,
       "experimental_48h_score_pct": 1.81,
-      "forecast_rain_72h_mm": 0.2,
+      "forecast_rain_72h_mm": 0.0,
       "experimental_72h_score_pct": 1.66
     },
     {
@@ -37,9 +37,9 @@
       "longitude": 91.8687,
       "forecast_rain_24h_mm": 0.0,
       "experimental_24h_score_pct": 1.98,
-      "forecast_rain_48h_mm": 0.2,
+      "forecast_rain_48h_mm": 0.0,
       "experimental_48h_score_pct": 2.32,
-      "forecast_rain_72h_mm": 0.4,
+      "forecast_rain_72h_mm": 0.1,
       "experimental_72h_score_pct": 2.19
     },
     {
@@ -51,8 +51,8 @@
       "experimental_24h_score_pct": 2.22,
       "forecast_rain_48h_mm": 0.0,
       "experimental_48h_score_pct": 2.63,
-      "forecast_rain_72h_mm": 0.3,
-      "experimental_72h_score_pct": 4.76
+      "forecast_rain_72h_mm": 0.0,
+      "experimental_72h_score_pct": 4.75
     },
     {
       "station_id": "KU02",
@@ -63,8 +63,8 @@
       "experimental_24h_score_pct": 2.27,
       "forecast_rain_48h_mm": 0.0,
       "experimental_48h_score_pct": 3.25,
-      "forecast_rain_72h_mm": 0.5,
-      "experimental_72h_score_pct": 6.81
+      "forecast_rain_72h_mm": 0.1,
+      "experimental_72h_score_pct": 6.78
     },
     {
       "station_id": "NM01",
@@ -73,10 +73,10 @@
       "longitude": 90.7333,
       "forecast_rain_24h_mm": 0.0,
       "experimental_24h_score_pct": 2.06,
-      "forecast_rain_48h_mm": 2.2,
-      "experimental_48h_score_pct": 2.59,
-      "forecast_rain_72h_mm": 2.2,
-      "experimental_72h_score_pct": 3.12
+      "forecast_rain_48h_mm": 0.0,
+      "experimental_48h_score_pct": 2.52,
+      "forecast_rain_72h_mm": 0.2,
+      "experimental_72h_score_pct": 3.05
     },
     {
       "station_id": "ME02",
