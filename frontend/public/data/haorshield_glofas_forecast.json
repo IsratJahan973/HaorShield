@@ -1,5 +1,5 @@
 {
-  "retrieved_at": "2026-12-06T06:27:02.736976+00:00",
+  "retrieved_at": "2026-12-06T20:00:54.152346+00:00",
   "source": "Copernicus GloFAS v4 via Open-Meteo",
   "hydrology_model": "forecast_v4",
   "historical_reference": "1984-2021 consolidated_v4",
@@ -90,11 +90,11 @@
       "model_longitude": 91.875,
       "flow_band_24": 0,
       "flow_label_24": "Below historical high-flow threshold",
-      "peak_discharge_24_m3_s": 5.28,
+      "peak_discharge_24_m3_s": 5.27,
       "daily_forecasts_24": [
         {
           "date_utc": "2026-12-07",
-          "discharge_m3_s": 5.28,
+          "discharge_m3_s": 5.27,
           "flow_band": 0,
           "historical_p95_m3_s": 8.46,
           "historical_p99_m3_s": 9.451
@@ -102,11 +102,11 @@
       ],
       "flow_band_48": 0,
       "flow_label_48": "Below historical high-flow threshold",
-      "peak_discharge_48_m3_s": 5.28,
+      "peak_discharge_48_m3_s": 5.27,
       "daily_forecasts_48": [
         {
           "date_utc": "2026-12-07",
-          "discharge_m3_s": 5.28,
+          "discharge_m3_s": 5.27,
           "flow_band": 0,
           "historical_p95_m3_s": 8.46,
           "historical_p99_m3_s": 9.451
@@ -121,11 +121,11 @@
       ],
       "flow_band_72": 0,
       "flow_label_72": "Below historical high-flow threshold",
-      "peak_discharge_72_m3_s": 5.28,
+      "peak_discharge_72_m3_s": 5.27,
       "daily_forecasts_72": [
         {
           "date_utc": "2026-12-07",
-          "discharge_m3_s": 5.28,
+          "discharge_m3_s": 5.27,
           "flow_band": 0,
           "historical_p95_m3_s": 8.46,
           "historical_p99_m3_s": 9.451
