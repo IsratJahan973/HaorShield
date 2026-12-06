@@ -1,10 +1,10 @@
 {
-  "issued_at": "2026-12-06T13:35:23.648368+06:00",
-  "target_window_start_local": "2026-12-07",
+  "issued_at": "2026-12-07T02:32:21.215580+06:00",
+  "target_window_start_local": "2026-12-08",
   "target_window_end_local": {
-    "24": "2026-12-08",
-    "48": "2026-12-09",
-    "72": "2026-12-10"
+    "24": "2026-12-09",
+    "48": "2026-12-10",
+    "72": "2026-12-11"
   },
   "forecast_horizons_hours": [
     24,
@@ -23,11 +23,11 @@
       "station": "Sunamganj",
       "latitude": 25.0658,
       "longitude": 91.395,
-      "forecast_rain_24h_mm": 0.1,
+      "forecast_rain_24h_mm": 0.0,
       "experimental_24h_score_pct": 1.99,
-      "forecast_rain_48h_mm": 0.1,
+      "forecast_rain_48h_mm": 0.0,
       "experimental_48h_score_pct": 1.81,
-      "forecast_rain_72h_mm": 0.1,
+      "forecast_rain_72h_mm": 0.0,
       "experimental_72h_score_pct": 1.66
     },
     {
@@ -35,12 +35,12 @@
       "station": "Sylhet",
       "latitude": 24.8949,
       "longitude": 91.8687,
-      "forecast_rain_24h_mm": 0.3,
+      "forecast_rain_24h_mm": 0.0,
       "experimental_24h_score_pct": 1.98,
-      "forecast_rain_48h_mm": 0.3,
-      "experimental_48h_score_pct": 2.33,
-      "forecast_rain_72h_mm": 0.3,
-      "experimental_72h_score_pct": 2.19
+      "forecast_rain_48h_mm": 0.0,
+      "experimental_48h_score_pct": 2.32,
+      "forecast_rain_72h_mm": 0.0,
+      "experimental_72h_score_pct": 2.18
     },
     {
       "station_id": "KU01",
@@ -59,23 +59,23 @@
       "station": "Amalshid",
       "latitude": 24.8167,
       "longitude": 92.2,
-      "forecast_rain_24h_mm": 0.0,
+      "forecast_rain_24h_mm": 0.1,
       "experimental_24h_score_pct": 2.27,
-      "forecast_rain_48h_mm": 0.2,
+      "forecast_rain_48h_mm": 0.1,
       "experimental_48h_score_pct": 3.25,
-      "forecast_rain_72h_mm": 0.2,
-      "experimental_72h_score_pct": 6.79
+      "forecast_rain_72h_mm": 0.1,
+      "experimental_72h_score_pct": 6.78
     },
     {
       "station_id": "NM01",
       "station": "Durgapur",
       "latitude": 25.15,
       "longitude": 90.7333,
-      "forecast_rain_24h_mm": 0.4,
+      "forecast_rain_24h_mm": 0.2,
       "experimental_24h_score_pct": 2.07,
-      "forecast_rain_48h_mm": 0.4,
-      "experimental_48h_score_pct": 2.53,
-      "forecast_rain_72h_mm": 0.4,
+      "forecast_rain_48h_mm": 0.2,
+      "experimental_48h_score_pct": 2.52,
+      "forecast_rain_72h_mm": 0.2,
       "experimental_72h_score_pct": 3.05
     },
     {

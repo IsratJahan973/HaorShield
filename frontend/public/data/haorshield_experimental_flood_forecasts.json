@@ -1,5 +1,5 @@
 {
-  "issued_at": "2026-12-06T13:35:22.134130+06:00",
+  "issued_at": "2026-12-07T02:32:19.101301+06:00",
   "coverage": "Six northeast-region river stations",
   "forecast_horizons_hours": [
     24,
@@ -16,54 +16,54 @@
       "station": "Sunamganj",
       "latitude": 25.0658,
       "longitude": 91.395,
-      "experimental_24h_score_pct": 0.01,
-      "experimental_48h_score_pct": 0.14,
-      "experimental_72h_score_pct": 0.69
+      "experimental_24h_score_pct": 0.32,
+      "experimental_48h_score_pct": 3.57,
+      "experimental_72h_score_pct": 5.61
     },
     {
       "station_id": "SW174",
       "station": "Sylhet",
       "latitude": 24.8949,
       "longitude": 91.8687,
-      "experimental_24h_score_pct": 0.03,
-      "experimental_48h_score_pct": 0.13,
-      "experimental_72h_score_pct": 0.66
+      "experimental_24h_score_pct": 0.32,
+      "experimental_48h_score_pct": 3.37,
+      "experimental_72h_score_pct": 5.36
     },
     {
       "station_id": "KU01",
       "station": "Sherpur (Sylhet)",
       "latitude": 24.6833,
       "longitude": 91.8667,
-      "experimental_24h_score_pct": 0.02,
-      "experimental_48h_score_pct": 0.33,
-      "experimental_72h_score_pct": 1.24
+      "experimental_24h_score_pct": 0.32,
+      "experimental_48h_score_pct": 4.4,
+      "experimental_72h_score_pct": 6.48
     },
     {
       "station_id": "KU02",
       "station": "Amalshid",
       "latitude": 24.8167,
       "longitude": 92.2,
-      "experimental_24h_score_pct": 0.16,
-      "experimental_48h_score_pct": 1.22,
-      "experimental_72h_score_pct": 2.69
+      "experimental_24h_score_pct": 0.68,
+      "experimental_48h_score_pct": 5.18,
+      "experimental_72h_score_pct": 7.28
     },
     {
       "station_id": "NM01",
       "station": "Durgapur (Netrakona)",
       "latitude": 25.15,
       "longitude": 90.7333,
-      "experimental_24h_score_pct": 0.01,
-      "experimental_48h_score_pct": 0.14,
-      "experimental_72h_score_pct": 0.71
+      "experimental_24h_score_pct": 0.45,
+      "experimental_48h_score_pct": 3.26,
+      "experimental_72h_score_pct": 5.39
     },
     {
       "station_id": "ME02",
       "station": "Bhairab Bazar",
       "latitude": 24.05,
       "longitude": 90.9833,
-      "experimental_24h_score_pct": 0.33,
-      "experimental_48h_score_pct": 1.61,
-      "experimental_72h_score_pct": 4.16
+      "experimental_24h_score_pct": 0.76,
+      "experimental_48h_score_pct": 6.08,
+      "experimental_72h_score_pct": 8.53
     }
   ]
 }
