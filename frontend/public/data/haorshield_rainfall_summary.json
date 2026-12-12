@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:59:11.088678+06:00",
+  "generated_at": "2026-12-12T11:25:01.629016+06:00",
   "source": "Open-Meteo forecast API",
   "method": "10 km spatial rainfall-screening grid",
   "disclaimer": "Rainfall screening only. Not a validated flood forecast, probability or inundation estimate.",
@@ -9,26 +9,31 @@
   "windows": {
     "24": {
       "total_area_by_category_km2": {
-        "Low Forecast Rainfall": 19528.39
+        "Low Forecast Rainfall": 15527.36,
+        "Moderate Rainfall": 4001.04
       },
       "districts": {
         "Brahmanbaria": {
           "Low Forecast Rainfall": 1913.64
         },
         "Kishoreganj": {
-          "Low Forecast Rainfall": 2557.44
+          "Moderate Rainfall": 1094.16,
+          "Low Forecast Rainfall": 1463.28
         },
         "Netrakona": {
-          "Low Forecast Rainfall": 2789.83
+          "Moderate Rainfall": 1873.2,
+          "Low Forecast Rainfall": 916.63
         },
         "Habiganj": {
-          "Low Forecast Rainfall": 2590.07
+          "Low Forecast Rainfall": 2288.96,
+          "Moderate Rainfall": 301.1
         },
         "Moulvibazar": {
           "Low Forecast Rainfall": 2553.63
         },
         "Sunamganj": {
-          "Low Forecast Rainfall": 3649.67
+          "Low Forecast Rainfall": 2917.1,
+          "Moderate Rainfall": 732.57
         },
         "Sylhet": {
           "Low Forecast Rainfall": 3474.1
@@ -37,63 +42,71 @@
     },
     "48": {
       "total_area_by_category_km2": {
-        "Moderate Rainfall": 617.05,
-        "Low Forecast Rainfall": 18911.34
+        "Moderate Rainfall": 13810.24,
+        "Low Forecast Rainfall": 5718.15
       },
       "districts": {
         "Brahmanbaria": {
-          "Moderate Rainfall": 117.05,
-          "Low Forecast Rainfall": 1796.59
+          "Moderate Rainfall": 1153.52,
+          "Low Forecast Rainfall": 760.12
         },
         "Kishoreganj": {
-          "Low Forecast Rainfall": 2068.75,
-          "Moderate Rainfall": 488.69
+          "Moderate Rainfall": 2557.44
         },
         "Netrakona": {
-          "Low Forecast Rainfall": 2789.83
+          "Moderate Rainfall": 1631.47,
+          "Low Forecast Rainfall": 1158.36
         },
         "Habiganj": {
-          "Low Forecast Rainfall": 2578.76,
-          "Moderate Rainfall": 11.31
+          "Moderate Rainfall": 2553.01,
+          "Low Forecast Rainfall": 37.06
         },
         "Moulvibazar": {
-          "Low Forecast Rainfall": 2553.63
+          "Moderate Rainfall": 2553.63
         },
         "Sunamganj": {
-          "Low Forecast Rainfall": 3649.67
+          "Low Forecast Rainfall": 2240.01,
+          "Moderate Rainfall": 1409.66
         },
         "Sylhet": {
-          "Low Forecast Rainfall": 3474.1
+          "Moderate Rainfall": 1951.5,
+          "Low Forecast Rainfall": 1522.61
         }
       }
     },
     "72": {
       "total_area_by_category_km2": {
-        "Low Forecast Rainfall": 19518.2,
-        "Moderate Rainfall": 10.19
+        "Low Forecast Rainfall": 8345.52,
+        "Moderate Rainfall": 11182.88
       },
       "districts": {
         "Brahmanbaria": {
-          "Low Forecast Rainfall": 1913.64
+          "Low Forecast Rainfall": 1471.2,
+          "Moderate Rainfall": 442.45
         },
         "Kishoreganj": {
-          "Low Forecast Rainfall": 2557.44
+          "Moderate Rainfall": 2437.1,
+          "Low Forecast Rainfall": 120.35
         },
         "Netrakona": {
-          "Low Forecast Rainfall": 2779.64,
-          "Moderate Rainfall": 10.19
+          "Low Forecast Rainfall": 1695.61,
+          "Moderate Rainfall": 1094.21
         },
         "Habiganj": {
-          "Low Forecast Rainfall": 2590.07
+          "Moderate Rainfall": 2339.4,
+          "Low Forecast Rainfall": 250.67
         },
         "Moulvibazar": {
-          "Low Forecast Rainfall": 2553.63
+          "Moderate Rainfall": 2501.51,
+          "Low Forecast Rainfall": 52.13
         },
         "Sunamganj": {
-          "Low Forecast Rainfall": 3649.67
+          "Low Forecast Rainfall": 2784.74,
+          "Moderate Rainfall": 864.94
         },
         "Sylhet": {
-          "Low Forecast Rainfall": 3474.1
+          "Moderate Rainfall": 1503.27,
+          "Low Forecast Rainfall": 1970.83
         }
       }
     }
