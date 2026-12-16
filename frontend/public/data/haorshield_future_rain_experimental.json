@@ -1,10 +1,10 @@
 {
-  "issued_at": "2026-12-16T14:35:13.263853+06:00",
-  "target_window_start_local": "2026-12-17",
+  "issued_at": "2026-12-17T03:05:00.570485+06:00",
+  "target_window_start_local": "2026-12-18",
   "target_window_end_local": {
-    "24": "2026-12-18",
-    "48": "2026-12-19",
-    "72": "2026-12-20"
+    "24": "2026-12-19",
+    "48": "2026-12-20",
+    "72": "2026-12-21"
   },
   "forecast_horizons_hours": [
     24,
@@ -24,11 +24,11 @@
       "latitude": 25.0658,
       "longitude": 91.395,
       "forecast_rain_24h_mm": 0.0,
-      "experimental_24h_score_pct": 2.15,
+      "experimental_24h_score_pct": 2.02,
       "forecast_rain_48h_mm": 0.0,
-      "experimental_48h_score_pct": 1.87,
+      "experimental_48h_score_pct": 1.82,
       "forecast_rain_72h_mm": 0.0,
-      "experimental_72h_score_pct": 1.69
+      "experimental_72h_score_pct": 1.67
     },
     {
       "station_id": "SW174",
@@ -36,11 +36,11 @@
       "latitude": 24.8949,
       "longitude": 91.8687,
       "forecast_rain_24h_mm": 0.0,
-      "experimental_24h_score_pct": 2.26,
+      "experimental_24h_score_pct": 2.05,
       "forecast_rain_48h_mm": 0.0,
-      "experimental_48h_score_pct": 2.44,
+      "experimental_48h_score_pct": 2.37,
       "forecast_rain_72h_mm": 0.0,
-      "experimental_72h_score_pct": 2.26
+      "experimental_72h_score_pct": 2.21
     },
     {
       "station_id": "KU01",
@@ -48,11 +48,11 @@
       "latitude": 24.6833,
       "longitude": 91.8667,
       "forecast_rain_24h_mm": 0.0,
-      "experimental_24h_score_pct": 2.47,
+      "experimental_24h_score_pct": 2.25,
       "forecast_rain_48h_mm": 0.0,
-      "experimental_48h_score_pct": 2.73,
+      "experimental_48h_score_pct": 2.65,
       "forecast_rain_72h_mm": 0.0,
-      "experimental_72h_score_pct": 4.88
+      "experimental_72h_score_pct": 4.76
     },
     {
       "station_id": "KU02",
@@ -60,11 +60,11 @@
       "latitude": 24.8167,
       "longitude": 92.2,
       "forecast_rain_24h_mm": 0.0,
-      "experimental_24h_score_pct": 2.58,
+      "experimental_24h_score_pct": 2.33,
       "forecast_rain_48h_mm": 0.0,
-      "experimental_48h_score_pct": 3.41,
+      "experimental_48h_score_pct": 3.3,
       "forecast_rain_72h_mm": 0.0,
-      "experimental_72h_score_pct": 6.99
+      "experimental_72h_score_pct": 6.82
     },
     {
       "station_id": "NM01",
@@ -72,11 +72,11 @@
       "latitude": 25.15,
       "longitude": 90.7333,
       "forecast_rain_24h_mm": 0.0,
-      "experimental_24h_score_pct": 2.12,
+      "experimental_24h_score_pct": 2.07,
       "forecast_rain_48h_mm": 0.0,
-      "experimental_48h_score_pct": 2.55,
+      "experimental_48h_score_pct": 2.52,
       "forecast_rain_72h_mm": 0.0,
-      "experimental_72h_score_pct": 3.06
+      "experimental_72h_score_pct": 3.04
     },
     {
       "station_id": "ME02",
@@ -84,11 +84,11 @@
       "latitude": 24.05,
       "longitude": 90.9833,
       "forecast_rain_24h_mm": 0.0,
-      "experimental_24h_score_pct": 2.64,
+      "experimental_24h_score_pct": 2.38,
       "forecast_rain_48h_mm": 0.0,
-      "experimental_48h_score_pct": 3.32,
+      "experimental_48h_score_pct": 3.21,
       "forecast_rain_72h_mm": 0.0,
-      "experimental_72h_score_pct": 8.63
+      "experimental_72h_score_pct": 8.41
     }
   ]
 }
