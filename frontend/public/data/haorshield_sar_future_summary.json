@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T22:16:23.151976+00:00",
-  "issue_anchor_date_utc": "2026-12-18",
+  "generated_at": "2026-12-19T05:33:40.924538+00:00",
+  "issue_anchor_date_utc": "2026-12-19",
   "horizons_hours": [
     24,
     48,
@@ -19,25 +19,25 @@
   "area_warning": "Research land and cropland hectare proxies assume SAR-candidate fractions apply uniformly to geographic cells and cropland. They are NOT estimated actual flooded hectares.",
   "horizons": {
     "24": {
-      "target_satellite_date_utc": "2026-12-19",
-      "research_land_proxy_ha": 77979.68,
-      "research_cropland_proxy_ha": 45173.56,
+      "target_satellite_date_utc": "2026-12-20",
+      "research_land_proxy_ha": 95489.42,
+      "research_cropland_proxy_ha": 58794.17,
       "cells": 306,
       "model_variant": "antecedent_flow",
       "model_output": "experimental_SAR_candidate_fraction"
     },
     "48": {
-      "target_satellite_date_utc": "2026-12-20",
-      "research_land_proxy_ha": 52699.12,
-      "research_cropland_proxy_ha": 30304.02,
+      "target_satellite_date_utc": "2026-12-21",
+      "research_land_proxy_ha": 61577.19,
+      "research_cropland_proxy_ha": 36799.17,
       "cells": 306,
       "model_variant": "antecedent_flow",
       "model_output": "experimental_SAR_candidate_fraction"
     },
     "72": {
-      "target_satellite_date_utc": "2026-12-21",
-      "research_land_proxy_ha": 63500.35,
-      "research_cropland_proxy_ha": 37440.13,
+      "target_satellite_date_utc": "2026-12-22",
+      "research_land_proxy_ha": 86746.14,
+      "research_cropland_proxy_ha": 55434.68,
       "cells": 306,
       "model_variant": "antecedent_flow",
       "model_output": "experimental_SAR_candidate_fraction"
