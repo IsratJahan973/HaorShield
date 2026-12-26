@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25T22:37:12.653846+00:00",
+  "generated_at": "2026-12-26T05:03:19.857155+00:00",
   "data_type": "forecast_conditioned_historical_exposure_screening",
-  "forecast_start_utc": "2026-12-26",
+  "forecast_start_utc": "2026-12-27",
   "river_forecast_source": "Copernicus GloFAS v4",
   "rainfall_forecast_fresh": true,
-  "rainfall_data_issued_at": "2026-12-26T04:34:47.424534+06:00",
+  "rainfall_data_issued_at": "2026-12-26T11:00:54.310903+06:00",
   "historic_flood_events": [
     4382,
     4459,
