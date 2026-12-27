@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:50:54.420837+06:00",
+  "generated_at": "2026-12-27T18:49:58.703302+06:00",
   "source": "Open-Meteo forecast API",
   "method": "10 km spatial rainfall-screening grid",
   "disclaimer": "Rainfall screening only. Not a validated flood forecast, probability or inundation estimate.",
