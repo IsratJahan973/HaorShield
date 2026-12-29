@@ -1,9 +1,9 @@
 {
-  "retrieved_at": "2026-12-28T15:53:19.927986+00:00",
+  "retrieved_at": "2026-12-29T01:35:52.887072+00:00",
   "source": "Copernicus GloFAS v4 via Open-Meteo",
   "hydrology_model": "forecast_v4",
   "historical_reference": "1984-2021 consolidated_v4",
-  "forecast_start_utc": "2026-12-29",
+  "forecast_start_utc": "2026-12-30",
   "horizons": [
     24,
     48,
@@ -25,27 +25,8 @@
       "model_longitude": 91.375,
       "flow_band_24": 0,
       "flow_label_24": "Below historical high-flow threshold",
-      "peak_discharge_24_m3_s": 135.14,
+      "peak_discharge_24_m3_s": 134.52,
       "daily_forecasts_24": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 135.14,
-          "flow_band": 0,
-          "historical_p95_m3_s": 456.09,
-          "historical_p99_m3_s": 497.335
-        }
-      ],
-      "flow_band_48": 0,
-      "flow_label_48": "Below historical high-flow threshold",
-      "peak_discharge_48_m3_s": 135.14,
-      "daily_forecasts_48": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 135.14,
-          "flow_band": 0,
-          "historical_p95_m3_s": 456.09,
-          "historical_p99_m3_s": 497.335
-        },
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 134.52,
@@ -54,17 +35,10 @@
           "historical_p99_m3_s": 497.335
         }
       ],
-      "flow_band_72": 0,
-      "flow_label_72": "Below historical high-flow threshold",
-      "peak_discharge_72_m3_s": 135.14,
-      "daily_forecasts_72": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 135.14,
-          "flow_band": 0,
-          "historical_p95_m3_s": 456.09,
-          "historical_p99_m3_s": 497.335
-        },
+      "flow_band_48": 0,
+      "flow_label_48": "Below historical high-flow threshold",
+      "peak_discharge_48_m3_s": 134.52,
+      "daily_forecasts_48": [
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 134.52,
@@ -79,6 +53,32 @@
           "historical_p95_m3_s": 456.09,
           "historical_p99_m3_s": 497.335
         }
+      ],
+      "flow_band_72": 0,
+      "flow_label_72": "Below historical high-flow threshold",
+      "peak_discharge_72_m3_s": 134.52,
+      "daily_forecasts_72": [
+        {
+          "date_utc": "2026-12-30",
+          "discharge_m3_s": 134.52,
+          "flow_band": 0,
+          "historical_p95_m3_s": 456.09,
+          "historical_p99_m3_s": 497.335
+        },
+        {
+          "date_utc": "2026-12-31",
+          "discharge_m3_s": 133.59,
+          "flow_band": 0,
+          "historical_p95_m3_s": 456.09,
+          "historical_p99_m3_s": 497.335
+        },
+        {
+          "date_utc": "2027-01-01",
+          "discharge_m3_s": 132.05,
+          "flow_band": 0,
+          "historical_p95_m3_s": 293.168,
+          "historical_p99_m3_s": 331.66
+        }
       ]
     },
     {
@@ -90,27 +90,8 @@
       "model_longitude": 91.875,
       "flow_band_24": 0,
       "flow_label_24": "Below historical high-flow threshold",
-      "peak_discharge_24_m3_s": 3.33,
+      "peak_discharge_24_m3_s": 3.26,
       "daily_forecasts_24": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 3.33,
-          "flow_band": 0,
-          "historical_p95_m3_s": 8.46,
-          "historical_p99_m3_s": 9.451
-        }
-      ],
-      "flow_band_48": 0,
-      "flow_label_48": "Below historical high-flow threshold",
-      "peak_discharge_48_m3_s": 3.33,
-      "daily_forecasts_48": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 3.33,
-          "flow_band": 0,
-          "historical_p95_m3_s": 8.46,
-          "historical_p99_m3_s": 9.451
-        },
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 3.26,
@@ -119,17 +100,10 @@
           "historical_p99_m3_s": 9.451
         }
       ],
-      "flow_band_72": 0,
-      "flow_label_72": "Below historical high-flow threshold",
-      "peak_discharge_72_m3_s": 3.33,
-      "daily_forecasts_72": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 3.33,
-          "flow_band": 0,
-          "historical_p95_m3_s": 8.46,
-          "historical_p99_m3_s": 9.451
-        },
+      "flow_band_48": 0,
+      "flow_label_48": "Below historical high-flow threshold",
+      "peak_discharge_48_m3_s": 3.26,
+      "daily_forecasts_48": [
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 3.26,
@@ -144,6 +118,32 @@
           "historical_p95_m3_s": 8.46,
           "historical_p99_m3_s": 9.451
         }
+      ],
+      "flow_band_72": 0,
+      "flow_label_72": "Below historical high-flow threshold",
+      "peak_discharge_72_m3_s": 3.26,
+      "daily_forecasts_72": [
+        {
+          "date_utc": "2026-12-30",
+          "discharge_m3_s": 3.26,
+          "flow_band": 0,
+          "historical_p95_m3_s": 8.46,
+          "historical_p99_m3_s": 9.451
+        },
+        {
+          "date_utc": "2026-12-31",
+          "discharge_m3_s": 3.18,
+          "flow_band": 0,
+          "historical_p95_m3_s": 8.46,
+          "historical_p99_m3_s": 9.451
+        },
+        {
+          "date_utc": "2027-01-01",
+          "discharge_m3_s": 3.1,
+          "flow_band": 0,
+          "historical_p95_m3_s": 5.93,
+          "historical_p99_m3_s": 6.59
+        }
       ]
     },
     {
@@ -155,27 +155,8 @@
       "model_longitude": 91.875,
       "flow_band_24": 0,
       "flow_label_24": "Below historical high-flow threshold",
-      "peak_discharge_24_m3_s": 575.77,
+      "peak_discharge_24_m3_s": 573.12,
       "daily_forecasts_24": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 575.77,
-          "flow_band": 0,
-          "historical_p95_m3_s": 1152.194,
-          "historical_p99_m3_s": 1350.391
-        }
-      ],
-      "flow_band_48": 0,
-      "flow_label_48": "Below historical high-flow threshold",
-      "peak_discharge_48_m3_s": 575.77,
-      "daily_forecasts_48": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 575.77,
-          "flow_band": 0,
-          "historical_p95_m3_s": 1152.194,
-          "historical_p99_m3_s": 1350.391
-        },
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 573.12,
@@ -184,17 +165,10 @@
           "historical_p99_m3_s": 1350.391
         }
       ],
-      "flow_band_72": 0,
-      "flow_label_72": "Below historical high-flow threshold",
-      "peak_discharge_72_m3_s": 575.77,
-      "daily_forecasts_72": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 575.77,
-          "flow_band": 0,
-          "historical_p95_m3_s": 1152.194,
-          "historical_p99_m3_s": 1350.391
-        },
+      "flow_band_48": 0,
+      "flow_label_48": "Below historical high-flow threshold",
+      "peak_discharge_48_m3_s": 573.12,
+      "daily_forecasts_48": [
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 573.12,
@@ -209,6 +183,32 @@
           "historical_p95_m3_s": 1152.194,
           "historical_p99_m3_s": 1350.391
         }
+      ],
+      "flow_band_72": 0,
+      "flow_label_72": "Below historical high-flow threshold",
+      "peak_discharge_72_m3_s": 573.12,
+      "daily_forecasts_72": [
+        {
+          "date_utc": "2026-12-30",
+          "discharge_m3_s": 573.12,
+          "flow_band": 0,
+          "historical_p95_m3_s": 1152.194,
+          "historical_p99_m3_s": 1350.391
+        },
+        {
+          "date_utc": "2026-12-31",
+          "discharge_m3_s": 570.48,
+          "flow_band": 0,
+          "historical_p95_m3_s": 1152.194,
+          "historical_p99_m3_s": 1350.391
+        },
+        {
+          "date_utc": "2027-01-01",
+          "discharge_m3_s": 567.85,
+          "flow_band": 0,
+          "historical_p95_m3_s": 780.63,
+          "historical_p99_m3_s": 899.675
+        }
       ]
     },
     {
@@ -220,27 +220,8 @@
       "model_longitude": 92.17502,
       "flow_band_24": 0,
       "flow_label_24": "Below historical high-flow threshold",
-      "peak_discharge_24_m3_s": 1.84,
+      "peak_discharge_24_m3_s": 1.79,
       "daily_forecasts_24": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 1.84,
-          "flow_band": 0,
-          "historical_p95_m3_s": 5.226,
-          "historical_p99_m3_s": 5.686
-        }
-      ],
-      "flow_band_48": 0,
-      "flow_label_48": "Below historical high-flow threshold",
-      "peak_discharge_48_m3_s": 1.84,
-      "daily_forecasts_48": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 1.84,
-          "flow_band": 0,
-          "historical_p95_m3_s": 5.226,
-          "historical_p99_m3_s": 5.686
-        },
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 1.79,
@@ -249,17 +230,10 @@
           "historical_p99_m3_s": 5.686
         }
       ],
-      "flow_band_72": 0,
-      "flow_label_72": "Below historical high-flow threshold",
-      "peak_discharge_72_m3_s": 1.84,
-      "daily_forecasts_72": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 1.84,
-          "flow_band": 0,
-          "historical_p95_m3_s": 5.226,
-          "historical_p99_m3_s": 5.686
-        },
+      "flow_band_48": 0,
+      "flow_label_48": "Below historical high-flow threshold",
+      "peak_discharge_48_m3_s": 1.79,
+      "daily_forecasts_48": [
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 1.79,
@@ -274,6 +248,32 @@
           "historical_p95_m3_s": 5.226,
           "historical_p99_m3_s": 5.686
         }
+      ],
+      "flow_band_72": 0,
+      "flow_label_72": "Below historical high-flow threshold",
+      "peak_discharge_72_m3_s": 1.79,
+      "daily_forecasts_72": [
+        {
+          "date_utc": "2026-12-30",
+          "discharge_m3_s": 1.79,
+          "flow_band": 0,
+          "historical_p95_m3_s": 5.226,
+          "historical_p99_m3_s": 5.686
+        },
+        {
+          "date_utc": "2026-12-31",
+          "discharge_m3_s": 1.74,
+          "flow_band": 0,
+          "historical_p95_m3_s": 5.226,
+          "historical_p99_m3_s": 5.686
+        },
+        {
+          "date_utc": "2027-01-01",
+          "discharge_m3_s": 1.7,
+          "flow_band": 0,
+          "historical_p95_m3_s": 3.803,
+          "historical_p99_m3_s": 4.163
+        }
       ]
     },
     {
@@ -285,27 +285,8 @@
       "model_longitude": 90.725006,
       "flow_band_24": 0,
       "flow_label_24": "Below historical high-flow threshold",
-      "peak_discharge_24_m3_s": 2.06,
+      "peak_discharge_24_m3_s": 2.05,
       "daily_forecasts_24": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 2.06,
-          "flow_band": 0,
-          "historical_p95_m3_s": 5.476,
-          "historical_p99_m3_s": 6.133
-        }
-      ],
-      "flow_band_48": 0,
-      "flow_label_48": "Below historical high-flow threshold",
-      "peak_discharge_48_m3_s": 2.06,
-      "daily_forecasts_48": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 2.06,
-          "flow_band": 0,
-          "historical_p95_m3_s": 5.476,
-          "historical_p99_m3_s": 6.133
-        },
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 2.05,
@@ -314,17 +295,10 @@
           "historical_p99_m3_s": 6.133
         }
       ],
-      "flow_band_72": 0,
-      "flow_label_72": "Below historical high-flow threshold",
-      "peak_discharge_72_m3_s": 2.06,
-      "daily_forecasts_72": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 2.06,
-          "flow_band": 0,
-          "historical_p95_m3_s": 5.476,
-          "historical_p99_m3_s": 6.133
-        },
+      "flow_band_48": 0,
+      "flow_label_48": "Below historical high-flow threshold",
+      "peak_discharge_48_m3_s": 2.05,
+      "daily_forecasts_48": [
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 2.05,
@@ -339,6 +313,32 @@
           "historical_p95_m3_s": 5.476,
           "historical_p99_m3_s": 6.133
         }
+      ],
+      "flow_band_72": 0,
+      "flow_label_72": "Below historical high-flow threshold",
+      "peak_discharge_72_m3_s": 2.05,
+      "daily_forecasts_72": [
+        {
+          "date_utc": "2026-12-30",
+          "discharge_m3_s": 2.05,
+          "flow_band": 0,
+          "historical_p95_m3_s": 5.476,
+          "historical_p99_m3_s": 6.133
+        },
+        {
+          "date_utc": "2026-12-31",
+          "discharge_m3_s": 2.05,
+          "flow_band": 0,
+          "historical_p95_m3_s": 5.476,
+          "historical_p99_m3_s": 6.133
+        },
+        {
+          "date_utc": "2027-01-01",
+          "discharge_m3_s": 2.04,
+          "flow_band": 0,
+          "historical_p95_m3_s": 3.83,
+          "historical_p99_m3_s": 4.198
+        }
       ]
     },
     {
@@ -350,27 +350,8 @@
       "model_longitude": 90.975006,
       "flow_band_24": 0,
       "flow_label_24": "Below historical high-flow threshold",
-      "peak_discharge_24_m3_s": 0.2,
+      "peak_discharge_24_m3_s": 0.18,
       "daily_forecasts_24": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 0.2,
-          "flow_band": 0,
-          "historical_p95_m3_s": 1.929,
-          "historical_p99_m3_s": 3.014
-        }
-      ],
-      "flow_band_48": 0,
-      "flow_label_48": "Below historical high-flow threshold",
-      "peak_discharge_48_m3_s": 0.2,
-      "daily_forecasts_48": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 0.2,
-          "flow_band": 0,
-          "historical_p95_m3_s": 1.929,
-          "historical_p99_m3_s": 3.014
-        },
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 0.18,
@@ -379,17 +360,10 @@
           "historical_p99_m3_s": 3.014
         }
       ],
-      "flow_band_72": 0,
-      "flow_label_72": "Below historical high-flow threshold",
-      "peak_discharge_72_m3_s": 0.2,
-      "daily_forecasts_72": [
-        {
-          "date_utc": "2026-12-29",
-          "discharge_m3_s": 0.2,
-          "flow_band": 0,
-          "historical_p95_m3_s": 1.929,
-          "historical_p99_m3_s": 3.014
-        },
+      "flow_band_48": 0,
+      "flow_label_48": "Below historical high-flow threshold",
+      "peak_discharge_48_m3_s": 0.18,
+      "daily_forecasts_48": [
         {
           "date_utc": "2026-12-30",
           "discharge_m3_s": 0.18,
@@ -403,6 +377,32 @@
           "flow_band": 0,
           "historical_p95_m3_s": 1.929,
           "historical_p99_m3_s": 3.014
+        }
+      ],
+      "flow_band_72": 0,
+      "flow_label_72": "Below historical high-flow threshold",
+      "peak_discharge_72_m3_s": 0.18,
+      "daily_forecasts_72": [
+        {
+          "date_utc": "2026-12-30",
+          "discharge_m3_s": 0.18,
+          "flow_band": 0,
+          "historical_p95_m3_s": 1.929,
+          "historical_p99_m3_s": 3.014
+        },
+        {
+          "date_utc": "2026-12-31",
+          "discharge_m3_s": 0.16,
+          "flow_band": 0,
+          "historical_p95_m3_s": 1.929,
+          "historical_p99_m3_s": 3.014
+        },
+        {
+          "date_utc": "2027-01-01",
+          "discharge_m3_s": 0.15,
+          "flow_band": 0,
+          "historical_p95_m3_s": 1.12,
+          "historical_p99_m3_s": 1.345
         }
       ]
     }
